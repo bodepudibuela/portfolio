@@ -1,4 +1,5 @@
 import { Github, ArrowUpRight } from "lucide-react";
+import echoFurnitureImg from "../pexels-artbovich-8135110.jpg";
 
 const githubProjects = [
   {
@@ -17,7 +18,7 @@ const githubProjects = [
     tags: ["React", "Node.js", "MySQL", "E-commerce"],
     liveUrl: "https://echo-furniture.vercel.app",
     githubUrl: "https://github.com/bodepudibuela/Codealpha_echo-furniture",
-    image: "src/app/pexels-artbovich-8135110.jpg",
+    image: echoFurnitureImg,
   },
   {
     id: "vibely",
