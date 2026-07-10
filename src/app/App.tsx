@@ -115,12 +115,12 @@ useEffect(() => {
       {/* ─── HERO ────────────────────────────────────────────────── */}
       <section
         ref={heroRef}
-        className="relative min-h-screen flex flex-col justify-end pb-20 px-8 overflow-hidden"
+        className="relative min-h-screen flex flex-col justify-end pb-12 md:pb-20 px-6 md:px-8 overflow-hidden"
       >
       <img
   src={profileImg}
   alt="Buela Bodepudi"
-  className={`absolute top-24 right-20 w-100 h-120 object-cover rounded-lg shadow-lg transition-all duration-700 delay-150 ${
+  className={`relative md:absolute md:top-24 md:right-20 w-full max-w-[280px] md:w-100 h-64 md:h-120 object-cover rounded-lg shadow-lg mb-8 md:mb-0 transition-all duration-700 delay-150 ${
     loaded ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
   }`}
 />
@@ -162,7 +162,7 @@ useEffect(() => {
       </section>
 
       {/* ─── ABOUT ───────────────────────────────────────────────── */}
-      <section id="about" className="px-0 py-24 border-t border-border">
+      <section id="about" className="px-6 md:px-8 py-16 md:py-24 border-t border-border">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
           {/* label */}
           <div className="md:col-span-1">
