@@ -117,10 +117,10 @@ useEffect(() => {
         ref={heroRef}
         className="relative min-h-screen flex flex-col justify-end pb-12 md:pb-20 px-6 md:px-8 overflow-hidden"
       >
-      <img
+   <img
   src={profileImg}
   alt="Buela Bodepudi"
-  className={`relative md:absolute md:top-24 md:right-20 w-full max-w-[280px] md:w-100 h-64 md:h-120 object-cover rounded-lg shadow-lg mb-8 md:mb-0 transition-all duration-700 delay-150 ${
+  className={`relative md:absolute md:top-24 md:right-20 mt-24 md:mt-0 w-full max-w-[320px] md:w-100 h-80 md:h-120 object-cover rounded-lg shadow-lg mb-8 md:mb-0 transition-all duration-700 delay-150 ${
     loaded ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
   }`}
 />
