@@ -235,7 +235,7 @@ Each project taught me something new — debugging deployment issues, working wi
   </span>
 </a>
 
-      <a  href="https://instagram.com/buelaa_025"
+      <a  href="https://instagram.com/buelaa._"
           target="_blank"
           rel="noopener noreferrer"
           className="flex flex-col items-center justify-center gap-2 border border-border rounded-lg py-16 flex-1 text-sm hover:bg-secondary hover:border-accent hover:scale-105 transition-all duration-300"
